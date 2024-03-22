@@ -21,3 +21,11 @@ Embora amarrar a regra de negócio no código possa parecer uma solução simple
 Através da análise de grandes conjuntos de dados, os algoritmos de aprendizado de máquina são capazes de identificar padrões complexos e dinâmicos, adaptando-se automaticamente às mudanças sem a necessidade de intervenção manual. No entanto, para que o aprendizado de máquina seja eficaz, é fundamental contar com dados de qualidade. 
 
 Os dados, principal combustível para esses algoritmos, frequentemente se apresentam sujos e sem um padrão claro, especialmente em ambientes de produção. Em contraste, ambientes de pesquisa geralmente oferecem dados mais estáticos, com tamanho e variação conhecidos. Isso facilita o processo de pré-processamento e modelagem, tornando o aprendizado de máquina mais eficiente.
+
+## Os objetivos das corporações e os resultados das máquinas
+
+As corporações buscam, acima de tudo, maximizar seus lucros. Para isso, investem em diversas estratégias, incluindo o uso de tecnologias como o aprendizado de máquina. No entanto, é importante entender que os resultados das máquinas, muitas vezes medidos por métricas como acurácia e conversão, nem sempre se traduzem diretamente em crescimento financeiro.
+
+Embora métricas como acurácia e conversão sejam importantes para avaliar o desempenho dos modelos de aprendizado de máquina, elas não capturam o impacto real desses modelos nos resultados das empresas. Por exemplo, aumentar a acurácia de um modelo em 0,2% pode não levar a um aumento significativo no lucro, especialmente se for necessário investir recursos humanos e infraestrutura consideráveis para alcançar esse ganho marginal.
+
+Para avaliar o verdadeiro impacto do aprendizado de máquina nas corporações, é necessário ir além das métricas tradicionais e considerar uma visão holística que leve em conta, o contexto do negócio, o custo benefício da tecnologia e o impacto humano.
