@@ -1,2 +1,2 @@
-Medium posts:
+## Medium posts:
 - [Task #01](https://github.com/Unanimad/PPGEEC2318--APRENDIZADO-DE-MAQUINA-20241/wiki/Task-%2301) - [Designing Machine Learning Systems - First 3 chapters review](https://medium.com/@raphael.fontes/designing-machine-learning-systems-3-first-chapters-review-07038454ea51)
