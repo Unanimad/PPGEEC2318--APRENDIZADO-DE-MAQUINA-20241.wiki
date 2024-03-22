@@ -1,31 +1,31 @@
 # Designing Machine Learning Systems
 
-> Tendências de hoje podem ser notícias antigas amanhã.
+> Today's trends can be yesterday's news.
 
-Esta frase, retirada do livro [Designing Machine Learning Systems](https://www.amazon.com.br/Designing-Machine-Learning-Systems-English-ebook/dp/B0B1LGL2SR), ilustra a rapidez com que as mudanças impactam costumes e a vida das pessoas, em qualquer contexto. Novas tendências exigem adaptações constantes, seja no ambiente corporativo, nas universidades ou em laboratórios de pesquisa.
+This phrase, taken from the book [Designing Machine Learning Systems](https://www.amazon.com.br/Designing-Machine-Learning-Systems-English-ebook/dp/B0B1LGL2SR), illustrates how quickly changes impact customs and people's lives in any context. New trends demand constant adaptations, whether in the corporate environment, universities, or research laboratories.
 
-## A necessidade de adaptabilidade e os desafios do aprendizado de máquina
+## The need for adaptability and the challenges of machine learning
 
-As soluções de aprendizado de máquina só são úteis se os dados apresentarem padrões que possam ser aprendidos. Padrões simples, como calcular a média de um conjunto de números, não justificam o uso de tais ferramentas. Já padrões complexos, como o preço do aluguel imobiliário, preços de ações, clima, sugestão de livros, sumarização de conteúdos e edição de fotos, são exemplos de áreas onde o aprendizado de máquina pode ser aplicado com grande potencial.
+Machine learning solutions are only useful if the data presents patterns that can be learned. Simple patterns, such as calculating the average of a set of numbers, do not justify the use of such tools. Complex patterns, such as real estate rental prices, stock prices, weather, book recommendations, content summarization, and photo editing, are examples of areas where machine learning can be applied with great potential.
 
-Com o sucesso do aprendizado profundo, empresas cada vez mais recorrem ao aprendizado de máquina para solucionar desafios do dia-a-dia. No entanto, o simples uso de algoritmos não garante o sucesso. É fundamental desenhar todo o sistema para garantir sua fluidez e eficiência. O livro cita o exemplo do Google, onde os usuários abandonam páginas que demoram mais de três segundos para carregar.
+With the success of deep learning, companies increasingly turn to machine learning to solve everyday challenges. However, simply using algorithms does not guarantee success. It is essential to design the entire system to ensure its fluidity and efficiency. The book cites the example of Google, where users abandon pages that take more than three seconds to load.
 
-**Quando usar o aprendizado de máquina?**
+**When to use machine learning?**
 
-A resposta é simples, mas a implementação pode não ser: _quando houver um padrão que precise ser aprendido e um resultado que precisa ser previsto_.
+The answer is simple, but the implementation may not be: _when there is a pattern that needs to be learned and an outcome that needs to be predicted_.
 
-**Mas, e se o padrão mudar?**
+**But what if the pattern changes?**
 
-Embora amarrar a regra de negócio no código possa parecer uma solução simples para lidar com mudanças nos padrões, essa abordagem se torna inviável a longo prazo. Adaptar o código constantemente para acompanhar a evolução dos padrões é trabalhoso e ineficiente.
+Although hardcoding business rules into the code may seem like a simple solution to deal with changes in patterns, this approach becomes unfeasible in the long run. Constantly adapting the code to keep up with pattern evolution is laborious and inefficient.
 
-Através da análise de grandes conjuntos de dados, os algoritmos de aprendizado de máquina são capazes de identificar padrões complexos e dinâmicos, adaptando-se automaticamente às mudanças sem a necessidade de intervenção manual. No entanto, para que o aprendizado de máquina seja eficaz, é fundamental contar com dados de qualidade. 
+## Corporate objectives and machine outcomes
 
-Os dados, principal combustível para esses algoritmos, frequentemente se apresentam sujos e sem um padrão claro, especialmente em ambientes de produção. Em contraste, ambientes de pesquisa geralmente oferecem dados mais estáticos, com tamanho e variação conhecidos. Isso facilita o processo de pré-processamento e modelagem, tornando o aprendizado de máquina mais eficiente.
+Corporations seek, above all, to maximize their profits. To achieve this, they invest in various strategies, including the use of technologies such as machine learning. However, it is important to understand that machine outcomes, often measured by metrics such as accuracy and conversion, do not always translate directly into financial growth.
 
-## Os objetivos das corporações e os resultados das máquinas
+Although metrics such as accuracy and conversion are important for evaluating the performance of machine learning models, they do not capture the real impact of these models on business outcomes. For example, increasing a model's accuracy by 0.2% may not lead to a significant increase in profit, especially if considerable human resources and infrastructure investment are required to achieve this marginal gain.
 
-As corporações buscam, acima de tudo, maximizar seus lucros. Para isso, investem em diversas estratégias, incluindo o uso de tecnologias como o aprendizado de máquina. No entanto, é importante entender que os resultados das máquinas, muitas vezes medidos por métricas como acurácia e conversão, nem sempre se traduzem diretamente em crescimento financeiro.
+To assess the true impact of machine learning on corporations, it is necessary to go beyond traditional metrics and consider a holistic view that takes into account business context, cost-benefit of technology, and human impact.
 
-Embora métricas como acurácia e conversão sejam importantes para avaliar o desempenho dos modelos de aprendizado de máquina, elas não capturam o impacto real desses modelos nos resultados das empresas. Por exemplo, aumentar a acurácia de um modelo em 0,2% pode não levar a um aumento significativo no lucro, especialmente se for necessário investir recursos humanos e infraestrutura consideráveis para alcançar esse ganho marginal.
+Through the analysis of large datasets, machine learning algorithms are able to identify complex and dynamic patterns, adapting automatically to changes without the need for manual intervention. However, for machine learning to be effective, it is crucial to have quality data.
 
-Para avaliar o verdadeiro impacto do aprendizado de máquina nas corporações, é necessário ir além das métricas tradicionais e considerar uma visão holística que leve em conta, o contexto do negócio, o custo benefício da tecnologia e o impacto humano.
+Data, the main fuel for these algorithms, often come in dirty and without a clear pattern, especially in production environments. In contrast, research environments usually offer more static data, with known size and variation. This facilitates the preprocessing and modeling process, making machine learning more efficient. Additionally, knowing how to store and manipulate data is important for the quality of life of the machine learning model. The correct format to be stored will make it easy to use the data in future models.
