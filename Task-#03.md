@@ -107,7 +107,30 @@ model.compile(optimizer='adam', loss='binary_crossentropy', metrics=['accuracy']
 
 labels = np.array([0, 1])
 model.fit(padded_sequences, labels, epochs=10, batch_size=1, verbose=1)
+
+# Epoch 1/10
+# 2/2 [==============================] - 2s 16ms/step - loss: 0.6984 - accuracy: 0.5000
+# Epoch 2/10
+# 2/2 [==============================] - 0s 12ms/step - loss: 0.6859 - accuracy: 0.5000
+# Epoch 3/10
+# 2/2 [==============================] - 0s 10ms/step - loss: 0.6765 - accuracy: 1.0000
+# Epoch 4/10
+# 2/2 [==============================] - 0s 11ms/step - loss: 0.6670 - accuracy: 1.0000
+# Epoch 5/10
+# 2/2 [==============================] - 0s 15ms/step - loss: 0.6554 - accuracy: 1.0000
+# Epoch 6/10
+# 2/2 [==============================] - 0s 11ms/step - loss: 0.6413 - accuracy: 1.0000
+# Epoch 7/10
+# 2/2 [==============================] - 0s 10ms/step - loss: 0.6229 - accuracy: 1.0000
+# Epoch 8/10
+# 2/2 [==============================] - 0s 10ms/step - loss: 0.5988 - accuracy: 1.0000
+# Epoch 9/10
+# 2/2 [==============================] - 0s 10ms/step - loss: 0.5669 - accuracy: 1.0000
+# Epoch 10/10
+# 2/2 [==============================] - 0s 10ms/step - loss: 0.5244 - accuracy: 1.0000
+
 ```
+
 </details>
 
 ### Effective Theory
