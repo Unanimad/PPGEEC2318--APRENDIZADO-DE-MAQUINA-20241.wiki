@@ -164,3 +164,7 @@ print("Dimensions after reduction:", X_reduced.shape)
 
 
 ## Avaliação Crítica
+
+As teorias discutidas oferecem um arcabouço matemático e conceitual sólido para compreender o funcionamento dos modelos de aprendizado profundo. Baseando-se em princípios fundamentais como álgebra linear, cálculo e teoria da probabilidade, essas teorias permitem a construção de modelos complexos capazes de aprender a partir de dados e executar tarefas desafiadoras, como reconhecimento de padrões em imagens e processamento de linguagem natural. Além disso, ferramentas como as teorias de perturbação e eficácia possibilitam a análise e melhoria contínuas dos modelos, permitindo ajustes refinados e progressos incrementais.
+
+Entretanto, os modelos de aprendizado profundo frequentemente se tornam caixas pretas, sendo difíceis de interpretar completamente. Essa opacidade pode limitar a compreensão sobre como e por que os modelos tomam certas decisões. Além disso, a aplicação dessas teorias em cenários práticos geralmente exige conhecimento avançado em matemática e programação, o que pode ser uma barreira para muitos profissionais interessados em utilizar essas técnicas em suas áreas de atuação.
