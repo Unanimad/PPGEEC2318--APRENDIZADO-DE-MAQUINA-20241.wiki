@@ -36,6 +36,9 @@ print(X.toarray()[0])
 ### Perturbation Theory
 Pode ser aplicada para entender como pequenas alterações nessas variáveis afetam a precisão do modelo. Por exemplo, ao ajustar a taxa de aprendizado durante o treinamento de uma rede neural, podemos observar como isso influencia a velocidade de convergência e a precisão do modelo.
 
+<details>
+  <summary>Python code</summary>
+
 ```
 from sklearn.datasets import fetch_20newsgroups
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -67,8 +70,13 @@ for lr in [0.01, 0.1, 1.0]:
 
 ```
 
+</details>
+
 ### Interacting Theory
 Em um modelo de classificação de texto, as interações entre as palavras e suas representações são cruciais. Por exemplo, em uma rede neural recorrente (RNN), as conexões entre palavras em uma frase são dinamicamente atualizadas com base nas interações anteriores, permitindo ao modelo capturar dependências de longo prazo no texto. 
+
+<details>
+  <summary>Python code</summary>
 
 ```
 import numpy as np
@@ -103,11 +111,13 @@ model.compile(optimizer='adam', loss='binary_crossentropy', metrics=['accuracy']
 labels = np.array([0, 1])  # exemplo de rótulos binários
 model.fit(padded_sequences, labels, epochs=10, batch_size=1, verbose=1)
 ```
+</details>
 
 ### Effective Theory
 Para simplificar modelos de classificação de texto e torná-los mais eficazes, técnicas como redução de dimensionalidade podem ser aplicadas. Por exemplo, ao usar um modelo de classificação de texto baseado em redes neurais convolucionais (CNN), podemos aplicar técnicas de _pooling_ para reduzir o tamanho das representações de texto, mantendo apenas as características mais importantes para a tarefa de classificação. Isso resulta em modelos mais eficazes, capazes de processar grandes volumes de texto de forma eficiente e com melhor interpretabilidade.
 
-
+<details>
+  <summary>Python code</summary>
 ```
 from sklearn.decomposition import PCA
 from sklearn.datasets import fetch_20newsgroups
@@ -127,7 +137,7 @@ X_reduced = pca.fit_transform(X)
 print("Dimensões antes da redução:", X.shape)
 print("Dimensões após a redução:", X_reduced.shape)
 ```
-
+</details>
 
 
 
