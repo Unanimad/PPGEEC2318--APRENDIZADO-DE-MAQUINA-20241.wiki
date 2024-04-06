@@ -1,4 +1,4 @@
-# [The Principles of Deep Learning Theory](https://arxiv.org/pdf/2106.10165.pdf): Chapter 0 - Initialization
+# [The Principles of Deep Learning Theory](https://arxiv.org/pdf/2106.10165.pdf)<br/>Chapter 0 - Initialization
 
 <img src="https://github.com/Unanimad/PPGEEC2318--APRENDIZADO-DE-MAQUINA-20241/assets/5610653/0955408e-f569-4454-9254-6673120d8304" width=600/>
 
