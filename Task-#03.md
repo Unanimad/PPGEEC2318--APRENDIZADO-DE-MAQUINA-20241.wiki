@@ -9,7 +9,7 @@ Neurons are fundamental elements of neural networks, performing a simple functio
 
 ## Theoretical Implications - Theoretical Minimum
 
-É fundamental entender os fundamentos matemáticos por trás dos modelos de aprendizado profundo. Por exemplo, compreender como as palavras podem ser representadas numericamente usando técnicas como vetores de palavras (_word embeddings_) ou _one-hot encoding_.
+It is critical to understand the mathematical foundations behind deep learning models. For example, understanding how words can be represented numerically using techniques such as word embeddings or _one-hot encoding_.
 
 <details>
   <summary>Python code</summary>
@@ -37,7 +37,7 @@ print(X.toarray())
 </details>
 
 ### Perturbation Theory
-Pode ser aplicada para entender como pequenas alterações nessas variáveis afetam a precisão do modelo. Por exemplo, ao ajustar a taxa de aprendizado (_lr_) durante o treinamento de uma rede neural, podemos observar como isso influencia a velocidade de convergência e a precisão do modelo.
+It can be applied to understand how small changes in these variables affect model accuracy. For example, by adjusting the learning rate (_lr_) when training a neural network, we can observe how this influences the convergence speed and accuracy of the model.
 
 <details>
   <summary>Python code</summary>
@@ -68,14 +68,14 @@ for lr in [0.01, 0.1, 1.0]:
     model.fit(X_train, y_train)
     y_pred = model.predict(X_test)
     acc = accuracy_score(y_test, y_pred)
-    print(f"Acurácia com taxa de aprendizado {lr}: {acc}")
+    print(f"Accuracy {lr}: {acc}")
 
 ```
 
 </details>
 
 ### Interacting Theory
-Em um modelo de classificação de texto, as interações entre as palavras e suas representações são cruciais. Por exemplo, em uma rede neural recorrente (RNN), as conexões entre palavras em uma frase são dinamicamente atualizadas com base nas interações anteriores, permitindo ao modelo capturar dependências de longo prazo no texto. 
+In a text classification model, interactions between words and their representations are crucial. For example, in a recurrent neural network (RNN), connections between words in a sentence are dynamically updated based on previous interactions, allowing the model to capture long-term dependencies in the text.
 
 <details>
   <summary>Python code</summary>
@@ -134,7 +134,7 @@ model.fit(padded_sequences, labels, epochs=10, batch_size=1, verbose=1)
 </details>
 
 ### Effective Theory
-Para simplificar modelos e torná-los mais eficazes, técnicas como redução de dimensionalidade podem ser aplicadas. Por exemplo, ao usar um modelo de classificação de texto baseado em redes neurais convolucionais (CNN), podemos aplicar técnicas de _pooling_ para reduzir o tamanho das representações de texto, mantendo apenas as características mais importantes para a tarefa de classificação. Isso resulta em modelos mais eficazes, capazes de processar grandes volumes de texto de forma eficiente e com melhor interpretabilidade.
+To simplify models and make them more effective, techniques such as dimensionality reduction can be applied. For example, when using a text classification model based on convolutional neural networks (CNN), we can apply _pooling_ techniques to reduce the size of text representations, keeping only the features that are most important for the classification task. This results in more effective models, capable of processing large volumes of text efficiently and with better interpretability.
 
 <details>
   <summary>Python code</summary>
@@ -163,8 +163,8 @@ print("Dimensions after reduction:", X_reduced.shape)
 </details>
 
 
-## Avaliação Crítica
+## Personal Assessment
 
-As teorias discutidas oferecem um arcabouço matemático e conceitual sólido para compreender o funcionamento dos modelos de aprendizado profundo. Baseando-se em princípios fundamentais como álgebra linear, cálculo e teoria da probabilidade, essas teorias permitem a construção de modelos complexos capazes de aprender a partir de dados e executar tarefas desafiadoras, como reconhecimento de padrões em imagens e processamento de linguagem natural. Além disso, ferramentas como as teorias de perturbação e eficácia possibilitam a análise e melhoria contínuas dos modelos, permitindo ajustes refinados e progressos incrementais.
+The theories discussed offer a solid mathematical and conceptual framework for understanding how deep learning models work. Drawing on fundamental principles such as linear algebra, calculus and probability theory, these theories enable the construction of complex models capable of learning from data and performing challenging tasks such as pattern recognition in images and natural language processing. Furthermore, tools such as perturbation and effectiveness theories enable continuous analysis and improvement of models, allowing for refined adjustments and incremental progress.
 
-Entretanto, os modelos de aprendizado profundo frequentemente se tornam caixas pretas, sendo difíceis de interpretar completamente. Essa opacidade pode limitar a compreensão sobre como e por que os modelos tomam certas decisões. Além disso, a aplicação dessas teorias em cenários práticos geralmente exige conhecimento avançado em matemática e programação, o que pode ser uma barreira para muitos profissionais interessados em utilizar essas técnicas em suas áreas de atuação.
+However, deep learning models often become black boxes and are difficult to fully interpret. This opacity can limit understanding of how and why models make certain decisions. Furthermore, the application of these theories in practical scenarios generally requires advanced knowledge in mathematics and programming, which can be a barrier for many professionals interested in using these techniques in their areas of expertise.
